@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" preserveAspectRatio="none">
+  <filter id="fibres" x="0" y="0" width="100%" height="100%" filterUnits="userSpaceOnUse">
+    <feTurbulence type="fractalNoise" baseFrequency=".065" numOctaves="4" seed="7" result="paper"/>
+    <feDisplacementMap in="SourceGraphic" in2="paper" scale="9" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+  <rect x="5" y="5" width="790" height="990" fill="white" filter="url(#fibres)"/>
+</svg>

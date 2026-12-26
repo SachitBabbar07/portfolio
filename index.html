@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f6f0e4" />
+    <meta name="description" content="Sachit Babbar, AI/ML engineer and software developer in Punjab, India. Explore my work in AI evaluation, computer vision, and airfare estimation." />
+    <meta property="og:title" content="Sachit Babbar — AI/ML Engineer &amp; Software Developer" />
+    <meta property="og:description" content="From tracing a model’s answers to finding defects in glass. Explore my projects, skills and journey." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/art/mountain.webp" />
+    <link rel="icon" type="image/svg+xml" href="/mark.svg" />
+    <link rel="preload" href="/node_modules/@fontsource-variable/newsreader/files/newsreader-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/node_modules/@fontsource-variable/newsreader/files/newsreader-latin-standard-italic.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/src/style.css" />
+    <link rel="stylesheet" href="/src/responsive.css" />
+    <link rel="stylesheet" href="/src/journal.css" />
+    <link rel="stylesheet" href="/src/atlas.css" />
+    <title>Sachit Babbar — AI/ML Engineer &amp; Software Developer</title>
+  </head>
+  <body>
+    <svg class="definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <g id="trace-legend" class="trace-labels" text-anchor="middle" fill="#ffe8bd">
+          <text x="515" y="287">Request</text>
+          <text x="701" y="207">Retrieval</text>
+          <text x="901" y="268">Search</text>
+          <text x="683" y="460" class="error-label">Model timeout</text>
+        </g>
+      </defs>
+      <symbol id="mountains" viewBox="0 0 64 48">
+        <circle cx="46" cy="11" r="8" fill="var(--red)" />
+        <path d="M0 43 23 8l9 14 4-6 28 27H52L37 25l-5 7-9-13-13 24Zm15 0 8-15 10 15Zm20 0 4-9 8 9Z" fill="currentColor"/>
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 20 19 5M5 5h14v14"/></symbol>
+      <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19m-8-8 8 8 8-8"/></symbol>
+      <symbol id="github" viewBox="0 0 24 24">
+        <path d="M9 21.5c-5 1.4-5-2.5-7-3m14 4v-3.87a3.35 3.35 0 0 0-.94-2.62c3.14-.35 6.44-1.54 6.44-7a5.42 5.42 0 0 0-1.49-3.77 5.03 5.03 0 0 0-.13-3.74S18.7 1.15 16 2.92a13.38 13.38 0 0 0-8 0C5.3 1.15 4.12 1.5 4.12 1.5a5.03 5.03 0 0 0-.13 3.74A5.42 5.42 0 0 0 2.5 9.04c0 5.42 3.3 6.61 6.44 6.97A3.35 3.35 0 0 0 8 18.6v3.9"/>
+      </symbol>
+      <symbol id="linkedin" viewBox="0 0 24 24">
+        <path d="M16 8a6 6 0 0 1 6 6v7.5h-4.2V14a2.1 2.1 0 1 0-4.2 0v7.5H9.5v-13h4.1V10A4.5 4.5 0 0 1 16 8ZM2 8.5h4.15v13H2z"/><circle cx="4.08" cy="4" r="2.08"/>
+      </symbol>
+      <symbol id="sun" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="4.6"/><path d="M12 1.5V4m0 16v2.5M1.5 12H4m16 0h2.5M4.6 4.6 6.4 6.4m11.2 11.2 1.8 1.8m-14.8 0 1.8-1.8M17.6 6.4l1.8-1.8"/>
+      </symbol>
+      <symbol id="rain" viewBox="0 0 24 24">
+        <path d="M5.5 14a5.2 5.2 0 0 1 .4-10 6 6 0 0 1 10.6 2 4.5 4.5 0 1 1 1.6 8.8M9.5 13l-2 5.5m7.5-5.5-3.5 9M18 18l-1.2 3M6 21l-.35 1"/>
+      </symbol>
+      <symbol id="snow" viewBox="0 0 24 24">
+        <path d="M12 1v22M9 3l3 3 3-3M9 21l3-3 3 3M2.5 6.5l19 11M2.5 10l4.2-1.1L5.6 4.8m12.8 14.4-1.1-4.1 4.2-1.1M2.5 17.5l19-11M2.5 14l4.2 1.1-1.1 4.1m12.8-14.4-1.1 4.1 4.2 1.1"/>
+      </symbol>
+      <symbol id="moon" viewBox="0 0 24 24"><path d="M21.5 14.1A9.6 9.6 0 0 1 9.9 2.5a9.6 9.6 0 1 0 11.6 11.6Z"/></symbol>
+      <symbol id="copy-icon" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></symbol>
+      <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="2.5"/></symbol>
+      <symbol id="play" viewBox="0 0 24 24"><path d="M6 4l13 8-13 8Z"/></symbol>
+      <symbol id="screen" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M9 21h6M12 18v3"/></symbol>
+      <symbol id="artwork" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="2"/><path d="m2 17 6-6 4 4 3-3 7 6"/><circle cx="15" cy="8" r="1.5"/></symbol>
+    </svg>
+    <a class="skip" href="#work">Skip to work</a>
+    <header id="masthead">
+      <div class="header-wrap wide">
+        <div class="identity"><a class="brand" href="#home" aria-label="Sachit Babbar, home"><svg aria-hidden="true"><use href="#mountains"/></svg></a>
+          <button class="map-toggle" aria-label="Trail map" aria-haspopup="dialog" aria-controls="atlas">
+            <svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M2 6l6-3 8 3 6-3v15l-6 3-8-3-6 3ZM8 3v15M16 6v15"/><path d="M4 13q1-5 6-2t9 0" stroke-dasharray="1 3" stroke="var(--red)" stroke-width="2"/></svg>
+            <span>Trail map</span>
+          </button></div>
+        <nav id="navigation" aria-label="Main navigation">
+          <a href="#home" aria-current="location">Home</a>
+          <a href="#work">Work</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#journey">Journey</a>
+          <a href="#achievements" class="mobile-only">Achievements</a>
+          <a href="#contact" class="mobile-only">Contact</a>
+        </nav>
+        <a class="contact-link pill" href="#contact">Get in touch <svg class="icon"><use href="#arrow"/></svg></a>
+        <button class="menu-button" aria-label="Open navigation" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button>
+      </div>
+      <div class="reading" aria-hidden="true"></div>
+    </header>
+    <main>
+      <section id="home" class="hero" aria-labelledby="title" data-weather="sun">
+        <div class="scene" aria-hidden="true">
+          <picture>
+            <source media="(max-aspect-ratio: 1/1)" srcset="/art/mobile.webp" />
+            <img id="panorama" src="/art/mountain.webp" fetchpriority="high" alt="" />
+          </picture>
+          <canvas id="light"></canvas>
+        </div>
+        <canvas id="atmosphere" aria-hidden="true"></canvas>
+        <div class="hero-copy inner">
+          <p class="kicker mono intro"><span></span>Hello, I’m</p>
+          <h1 id="title"><span>Sachit</span> <span><em>Babbar</em><span class="period">.</span></span></h1>
+          <p class="role">AI/ML Engineer <em>&amp;</em> Software Developer</p>
+          <div class="hero-actions">
+            <a class="pill primary" href="#work">View my work <svg class="icon"><use href="#down"/></svg></a>
+            <a class="social" aria-label="Sachit on GitHub" href="https://github.com/SachitBabbar07" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#github"/></svg></a>
+            <a class="social" aria-label="Sachit on LinkedIn" href="https://www.linkedin.com/in/sachit-babbar/" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#linkedin"/></svg></a>
+          </div>
+        </div>
+        <a class="summit" href="#about" aria-label="Meet Sachit"><span>About me <svg class="icon"><use href="#arrow"/></svg></span></a>
+        <div class="hero-tools wide">
+         <div class="ambient">
+          <button class="sound" aria-pressed="false" type="button">
+            <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            <span class="sound-label">Sound off</span>
+          </button>
+           <button id="motion" hidden type="button" aria-label="Pause motion"><svg class="icon" aria-hidden="true"><use href="#pause"/></svg></button>
+         </div>
+          <a class="scroll mono" href="#work">Scroll to explore <span></span></a>
+          <div class="weather" role="group" aria-label="Change the weather">
+            <button data-mode="sun" aria-label="Sunshine" aria-pressed="true"><svg class="icon"><use href="#sun"/></svg></button>
+            <button data-mode="rain" aria-label="Rain" aria-pressed="false"><svg class="icon"><use href="#rain"/></svg></button>
+            <button data-mode="snow" aria-label="Snow" aria-pressed="false"><svg class="icon"><use href="#snow"/></svg></button>
+            <button data-mode="moon" aria-label="Night" aria-pressed="false"><svg class="icon"><use href="#moon"/></svg></button>
+          </div>
+        </div>
+      </section>
+
+      <section id="work" class="work" aria-labelledby="work-title">
+        <div class="inner">
+          <div class="section-head reveal">
+            <div><p class="kicker mono"><span></span>01 &nbsp; / &nbsp; Projects</p>
+            <h2 id="work-title">Selected <em>work</em><span>.</span></h2></div>
+            <a class="line-link" href="https://github.com/SachitBabbar07?tab=repositories" target="_blank" rel="noopener noreferrer">All repositories <svg class="icon"><use href="#arrow"/></svg></a>
+          </div>
+          <div class="project-gallery reveal">
+            <div class="project-list">
+              <button data-project="0" class="project active" aria-haspopup="dialog">
+                <span class="mono">01</span><span><strong>AgentTrace</strong><small>AI observability &amp; evaluation</small><span class="blurb"><span>Trace an AI agent’s steps to see where a request went wrong.</span></span></span><svg class="icon"><use href="#arrow"/></svg>
+              </button>
+              <button data-project="1" class="project" aria-haspopup="dialog">
+                <span class="mono">02</span><span><strong>SkyLens</strong><small>Airfare estimation</small><span class="blurb"><span>Compare flights across India and see how many fares support each estimate.</span></span></span><svg class="icon"><use href="#arrow"/></svg>
+              </button>
+              <button data-project="2" class="project" aria-haspopup="dialog">
+                <span class="mono">03</span><span><strong>VisionInspect</strong><small>Industrial computer vision</small><span class="blurb"><span>Find surface defects by learning what an intact part looks like.</span></span></span><svg class="icon"><use href="#arrow"/></svg>
+              </button>
+            </div>
+            <div class="exhibit">
+            <button class="print" aria-label="View project — AgentTrace" aria-haspopup="dialog">
+              <img class="active" src="/art/agenttrace.webp?v=2" width="1080" height="720" alt="An AI agent traces a request through retrieval and search to a model timeout" loading="lazy"/>
+              <img src="/art/skylens.webp" width="1080" height="720" alt="A passenger flight above the foothills" loading="lazy" />
+              <img src="/art/visioninspect.webp?v=2" width="1080" height="720" alt="A machine-vision camera inspects a chipped glass bottle on a factory conveyor" loading="lazy" />
+              <svg class="engraving" viewBox="0 0 1080 720" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none">
+                <defs>
+                  <path id="execution-path" pathLength="100" d="M515 212C594 105 801 101 901 193C1052 305 976 338 683 332"/>
+                  <pattern id="dial-ink" patternUnits="userSpaceOnUse" width="6" height="6">
+                    <path d="M-1 1l2 -2M0 6L6 0M5 7l2 -2" stroke="#782412" opacity=".46" stroke-width="2"/>
+                  </pattern>
+                  <g id="trace-stop">
+                    <circle r="45" stroke="#efc98c" stroke-width="1.5" stroke-dasharray="1 4" />
+                    <circle r="39" fill="currentColor" stroke="#ffddaa" stroke-width="2.5"/>
+                    <circle r="34" stroke="#ffddaa" opacity=".6"/>
+                  </g>
+                  <path id="wing-flash" d="M-25 0Q-2 -2 0 -17Q2 -2 25 0Q2 2 0 17Q-2 2 -25 0" fill="#fffef0" />
+                </defs>
+                <!-- Demo run in which retrieval and its search tool finish, then generation times out. -->
+                <g class="trace active">
+                  <use href="#execution-path" stroke="#f9ca86" stroke-width="2.5" stroke-dasharray=".14 .87" stroke-linecap="round"/>
+                  <use class="signal" href="#execution-path" stroke="#ffb04f" stroke-width="5" stroke-linecap="round" stroke-dasharray="3 97" />
+                  <g stroke="#ffe5b5" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+                    <g transform="translate(515 212)">
+                      <use href="#trace-stop"/>
+                      <path d="M-17 -6a9 9 0 0 1 9 -9H8a9 9 0 0 1 9 9V3a9 9 0 0 1 -9 9H0l-11 7v-8a9 9 0 0 1 -6 -8Z M-7 -2h14M-7 5h7"/>
+                    </g>
+                    <g transform="translate(701 132)">
+                      <use href="#trace-stop"/>
+                      <path d="M-9 -19H6l10 10v21H-9Z M6 -19v10h10M-16 -12v31H8M-2 -2h10M-2 5h7"/>
+                    </g>
+                    <g transform="translate(901 193)">
+                      <use href="#trace-stop"/>
+                      <circle cx="-4" cy="-5" r="13"/><path d="M6 5l13 13"/>
+                    </g>
+                  </g>
+                  <use href="#trace-legend"/>
+                  <g transform="translate(683 332)" stroke="#ffad6a">
+                    <circle class="echo" r="72" stroke-width="2"/>
+                    <circle r="90" stroke-width="2" opacity=".72" stroke-dasharray="1 5"/>
+                    <circle r="80" stroke-width="6" pathLength="60" stroke-dasharray=".18 .82"/>
+                    <circle r="80" stroke-width="13" pathLength="12" stroke-dasharray=".08 .92"/>
+                    <circle r="68" stroke-width="3" fill="#531e16"/>
+                    <circle r="62" fill="#e5471d" stroke="none"/>
+                    <circle r="62" fill="url(#dial-ink)" stroke-width="1.5"/>
+                    <g stroke="#ffe5ae" stroke-width="5" stroke-linecap="round">
+                      <circle r="36" stroke-dasharray="176 52" transform="rotate(76)"/>
+                      <path class="minute-hand" d="M0 0V-24"/>
+                      <path d="M0 0l-14 -9M18 18l22 22m0 -22L18 40"/>
+                    </g>
+                  </g>
+                  <ellipse class="optic" fill="#ffdb6e" cx="359" cy="239" rx="4" ry="8" transform="rotate(17 359 239)"/>
+                </g>
+                <g class="flight">
+                  <image class="vapour far" href="/art/skylens-cloud.webp" width="480" height="160" x="0" y="0"/>
+                  <g stroke="#fff7d7" stroke-linecap="round">
+                    <path class="wake" d="M399 345Q244 388 -35 457" />
+                    <path class="wake" d="M582 350Q326 416 -45 505" />
+                    <path class="reflection" d="M954 200Q825 249 570 329" pathLength="100"/>
+                  </g>
+                  <g transform="translate(604 414)"><use class="wingtip" href="#wing-flash" /></g>
+                  <g transform="translate(463 187)"><use class="wingtip" href="#wing-flash" /></g>
+                  <image class="vapour near" href="/art/skylens-cloud.webp" width="820" height="273" x="0" y="0"/>
+                </g>
+                <g class="inspect" stroke="#fff6d4">
+                  <ellipse cx="699" cy="341" rx="66" ry="27" stroke-width="11" />
+                  <path stroke-width="3.5" stroke-linecap="round" d="M722 422v-13h13m25 0h13v13m0 20v13h-13m-25 0h-13v-13" />
+                </g>
+              </svg>
+              <span class="product" hidden></span>
+              <span class="view-project">View project <svg class="icon"><use href="#arrow"/></svg></span>
+            </button>
+            <div class="plate">
+              <div class="plate-switch" role="group" aria-label="Preview type">
+                <button aria-pressed="true"><svg aria-hidden="true" class="icon"><use href="#artwork"/></svg>Artwork</button>
+                <button aria-pressed="false"><svg aria-hidden="true" class="icon"><use href="#screen"/></svg>Product</button>
+              </div>
+              <div class="plate-step">
+                <button aria-label="Previous project"><svg aria-hidden="true" class="icon"><use href="#down"/></svg></button>
+                <span class="mono" id="plate-number">01 / 03</span>
+                <button aria-label="Next project"><svg aria-hidden="true" class="icon"><use href="#down"/></svg></button>
+              </div>
+            </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" aria-labelledby="about-title">
+        <div class="about inner">
+          <div class="bio reveal">
+            <p class="kicker mono"><span></span>02 &nbsp; / &nbsp; About me</p>
+            <h2 id="about-title">Behind the <em>code</em><span>.</span></h2>
+            <p class="lead">I’m Sachit, a computer science student at Lovely Professional University in Punjab.</p>
+          </div>
+          <figure class="night-print reveal">
+            <div class="print-crop">
+              <div class="night-scene">
+                <img src="/art/taking-flight.webp" alt="Beside a lake at night, a traveller in a red jacket watches golden sparks rise from a laptop and form a paper crane." width="960" height="1200" loading="lazy" />
+                <svg class="starlight" viewBox="0 0 960 1200" aria-hidden="true">
+                  <defs>
+                    <radialGradient id="ember">
+                      <stop offset=".1" stop-color="#fffce4"/>
+                      <stop offset=".24" stop-color="#ffdc83" stop-opacity=".85"/>
+                      <stop offset=".5" stop-color="#ffab46" stop-opacity=".26"/>
+                      <stop offset="1" stop-color="#ff9f37" stop-opacity="0"/>
+                    </radialGradient>
+                  </defs>
+                  <g fill="url(#ember)">
+                    <circle cx="409" cy="720" r="24"/>
+                    <circle cx="430" cy="701" r="14" style="--delay:.18s"/>
+                    <circle cx="419" cy="652" r="16" style="--delay:.44s"/>
+                    <circle cx="426" cy="632" r="19" style="--delay:.66s"/>
+                    <circle cx="478" cy="573" r="21" style="--delay:1s"/>
+                    <circle cx="554" cy="529" r="28" style="--delay:1.36s"/>
+                    <circle cx="604" cy="492" r="16" style="--delay:1.68s"/>
+                    <circle cx="628" cy="471" r="23" style="--delay:1.94s"/>
+                    <circle cx="597" cy="435" r="19" style="--delay:2.28s"/>
+                    <circle cx="637" cy="383" r="15" style="--delay:2.58s"/>
+                    <circle cx="672" cy="359" r="21" style="--delay:2.85s"/>
+                    <circle cx="682" cy="338" r="33" style="--delay:3.1s"/>
+                    <circle cx="434" cy="89" r="24" style="--delay:4.2s"/>
+                    <circle cx="419" cy="336" r="17" style="--delay:5.6s"/>
+                  </g>
+                  <path class="fold" pathLength="1" d="M682 338 699 275 758 294 772 278 806 146 822 130 862 124"/>
+                </svg>
+              </div>
+            </div>
+          </figure>
+          <div class="bio reveal">
+            <p>I like building tools that make a model’s mistakes easier to find. Sometimes that means highlighting a crack in a bottle. Sometimes it means showing exactly where an AI assistant lost the thread.</p>
+            <p>I’m especially interested in the space between training a model and putting it in someone’s hands. What would help them decide when to trust its answer?</p>
+            <a class="line-link" href="#journey">Education &amp; milestones <svg class="icon"><use href="#down"/></svg></a>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" aria-labelledby="skills-title">
+        <div class="inner skills-layout">
+          <div class="skill-head reveal">
+            <p class="kicker mono"><span></span>03 &nbsp; / &nbsp; Skills</p>
+            <h2 id="skills-title">My <em>toolkit</em><span>.</span></h2>
+          </div>
+          <div class="instrument reveal" data-plate="0" aria-hidden="true">
+            <div class="instrument-sheet"><img src="/art/instruments.webp" alt="" width="2172" height="724" loading="lazy"/></div>
+            <span class="mono">Fig. 01 &nbsp; / &nbsp; Observation</span>
+          </div>
+          <div class="skills reveal">
+            <details name="skill" open>
+              <summary><span class="mono" aria-hidden="true">01</span>AI &amp; machine learning</summary>
+              <div><p>Python, PyTorch, scikit-learn, OpenCV, CatBoost, pandas, SHAP</p>
+              <button class="line-link" data-detail="2" aria-haspopup="dialog">How I used PyTorch in VisionInspect <svg class="icon"><use href="#arrow"/></svg></button></div>
+            </details>
+            <details name="skill">
+              <summary><span class="mono" aria-hidden="true">02</span>Full-stack development</summary>
+              <div><p>React, TypeScript, HTML, CSS, Node.js, FastAPI, Flask, PostgreSQL</p>
+              <button class="line-link" data-detail="1" aria-haspopup="dialog">How I built flight search in SkyLens <svg class="icon"><use href="#arrow"/></svg></button></div>
+            </details>
+            <details name="skill">
+              <summary><span class="mono" aria-hidden="true">03</span>Systems &amp; tooling</summary>
+              <div><p>C++, Java, C, Git, Docker, GitHub Actions, OpenTelemetry, Supabase</p>
+              <button class="line-link" data-detail="0" aria-haspopup="dialog">Inside AgentTrace with OpenTelemetry <svg class="icon"><use href="#arrow"/></svg></button></div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section id="journey" class="journey" aria-labelledby="journey-title">
+        <div class="inner">
+          <div class="route-title reveal">
+            <p class="kicker mono"><span></span>04 &nbsp; / &nbsp; Education &amp; milestones</p>
+            <h2 id="journey-title">My <em>journey</em><span>.</span></h2>
+            <div class="chart">
+            <svg class="route" viewBox="0 0 460 280" aria-hidden="true">
+              <g id="contours"></g>
+              <use href="#trail" class="route-base"/><path id="trail" d="M15 238C-1 164 187 250 154 188S94 64 202 108S297 168 325 118S326 39 409 37"/>
+              <g class="markers"><circle cx="15" cy="238" r="6"/><circle cx="154" cy="188" r="6"/><circle cx="202" cy="108" r="6"/><circle cx="325" cy="118" r="6"/><circle cx="409" cy="37" r="6"/></g>
+            </svg>
+            <div class="stops" role="group" aria-label="Journey stops">
+              <a href="#diploma" aria-label="Diploma" style="left:3.26%;top:85%"><span>Diploma</span></a>
+              <a href="#university" aria-label="University" style="left:33.48%;top:67.14%"><span>University</span></a>
+              <a href="#training" aria-label="Training" style="left:43.91%;top:38.57%"><span>Training</span></a>
+              <a href="#achievements" aria-label="VisionInspect" style="left:70.65%;top:42.14%"><span>VisionInspect</span></a>
+              <a href="#evaluation" aria-label="AgentTrace" style="left:88.91%;top:13.21%"><span>AgentTrace</span></a>
+            </div>
+            </div>
+            <div class="chart-key mono"><span id="chart-label">01 / Diploma</span><span>2022 – Present</span></div>
+          </div>
+          <ol class="milestones">
+            <li class="reveal" id="diploma">
+              <span class="mono">2022 – 2025</span>
+              <h3>CT Group of Institutions</h3>
+              <p>Diploma in Computer Science and Engineering.</p>
+            </li>
+            <li class="reveal" id="university">
+              <span class="mono">2025 – Present</span>
+              <h3>Lovely Professional University</h3>
+              <p>Studying Computer Science and Engineering in Phagwara, with a focus on machine learning and software development.</p>
+            </li>
+            <li class="reveal" id="training">
+              <span class="mono">2026 / Training</span>
+              <h3>From fundamentals to agents</h3>
+              <p>Completed Fundamentals of AI/ML through Infosys Springboard and Full Stack Generative and Agentic AI with Python on Udemy.</p>
+            </li>
+            <li class="reveal" id="achievements">
+              <p class="mono achievement-label">05 &nbsp; / &nbsp; Achievements</p>
+              <span class="mono">2026 / Computer vision</span>
+              <h3>Detecting the unfamiliar</h3>
+              <p>Our team trained VisionInspect on defect-free parts. We tested it on 83 bottle images from MVTec AD.</p>
+              <div class="evidence">
+                <img src="/work/bottle.webp" loading="lazy" width="105" height="105" alt="Heatmap on a cracked bottle rim"/>
+                <div><strong>0.9929</strong><small>Image-level AUROC</small></div>
+              </div>
+              <button class="line-link" data-detail="2" aria-haspopup="dialog">See the heatmap <svg class="icon"><use href="#arrow"/></svg></button>
+            </li>
+            <li class="reveal" id="evaluation">
+              <span class="mono">2026 / AI engineering</span>
+              <h3>Tracing an answer back to its source</h3>
+              <p>I built and deployed AgentTrace, then revised the evaluator. It agreed with six more reference labels on the same 28 held-out synthetic cases.</p>
+              <div class="scores"><span>Original <strong>16 / 28</strong></span><i style="--score:16"></i><span>Revised <strong>22 / 28</strong></span><i style="--score:22"></i></div>
+              <button class="line-link" data-detail="0" aria-haspopup="dialog">Explore AgentTrace <svg class="icon"><use href="#arrow"/></svg></button>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section id="contact" class="contact" aria-labelledby="contact-title">
+        <img class="lake" src="/art/lake.webp" width="1672" height="941" loading="lazy" alt="" />
+        <canvas id="water" aria-hidden="true"></canvas>
+        <div class="inner reveal">
+          <p class="kicker mono"><span></span>06 &nbsp; / &nbsp; Get in touch</p>
+          <h2 id="contact-title">Let’s <em>talk</em><span>.</span></h2>
+          <div class="email-row">
+            <a class="pill primary" href="mailto:sbabbar8987@gmail.com">
+              Send a message
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 15 22l-4-9-9-4L22 2Zm0 0L11 13"/></svg>
+            </a>
+            <button type="button" aria-label="Copy email address" title="Copy email address" id="copy">
+              <svg class="icon" aria-hidden="true"><use href="#copy-icon"/></svg>
+            </button>
+          </div>
+          <div class="email-feedback"><span role="status"></span> <span id="manual-email"></span></div>
+        </div>
+        <footer class="wide">
+          <span>© <span id="year">2026</span> Sachit Babbar</span>
+          <div>
+            <a href="https://github.com/SachitBabbar07" target="_blank" rel="noopener noreferrer">GitHub <svg class="icon"><use href="#arrow"/></svg></a>
+            <a href="https://www.linkedin.com/in/sachit-babbar/" target="_blank" rel="noopener noreferrer">LinkedIn <svg class="icon"><use href="#arrow"/></svg></a>
+            <time id="local-time" class="mono" title="My local time"></time>
+          </div>
+          <a href="#home">Back to top <svg class="icon"><use href="#down"/></svg></a>
+        </footer>
+      </section>
+    </main>
+    <dialog id="atlas" aria-labelledby="map-title">
+      <div class="atlas-paper">
+        <div class="landscape">
+          <img width="1672" height="941" src="/art/trail-map.webp" loading="lazy" alt="" />
+          <svg aria-hidden="true" viewBox="0 0 1672 941" class="walk">
+            <defs><path id="pass" d="M188 610C286 609 203 475 340 490S367 395 460 390S603 464 528 534 402 733 606 709 689 552 798 579Q861 588 857 501C847 438 954 479 958 408S1110 407 1068 320 1167 198 1216 265 1122 384 1230 422 1432 408 1320 545 1141 684 1249 730 1379 762 1435 782" pathLength="100"/></defs>
+            <g fill="none" stroke-linecap="round">
+              <use href="#pass" stroke="#fff3d9" stroke-width="6" opacity=".87"/>
+              <use href="#pass" stroke="#c73c13" stroke-width="3.5" stroke-dasharray=".23 .36"/>
+            </g>
+          </svg>
+        </div>
+        <div class="atlas-title"><h2 id="map-title">Trail <em>map</em><span>.</span></h2></div>
+        <button class="close-case map-close" aria-label="Close trail map" autofocus></button>
+        <div class="map-pins">
+          <a href="#home" style="--x:11.244%;--y:64.825%"><span class="place mono" aria-hidden="true">00</span><span>Home</span></a>
+          <a href="#work" style="--x:27.512%;--y:41.445%"><span class="place mono" aria-hidden="true">01</span><span>Work</span></a>
+          <a href="#about" style="--x:36.244%;--y:75.345%"><span class="place mono" aria-hidden="true">02</span><span>About</span></a>
+          <a href="#skills" style="--x:51.256%;--y:53.241%"><span class="place mono" aria-hidden="true">03</span><span>Skills</span></a>
+          <a href="#journey" style="--x:63.876%;--y:34.006%"><span class="place mono" aria-hidden="true">04</span><span>Journey</span></a>
+          <a href="#achievements" style="--x:78.947%;--y:57.917%"><span class="place mono" aria-hidden="true">05</span><span>Achievements</span></a>
+          <a href="#contact" style="--x:85.825%;--y:83.103%"><span class="place mono" aria-hidden="true">06</span><span>Contact</span></a>
+        </div>
+        <p class="map-here"><span aria-hidden="true"></span> You’re at <strong>Home</strong></p>
+      </div>
+    </dialog>
+    <dialog id="case-study" aria-labelledby="case-name">
+      <div class="case-bar">
+        <span class="mono" id="case-index"></span>
+        <button class="next-case">Next project <svg class="icon" aria-hidden="true"><use href="#down"/></svg></button>
+        <button aria-label="Close project" autofocus class="close-case"></button>
+      </div>
+      <div id="case-body"></div>
+    </dialog>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
