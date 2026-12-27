@@ -8,6 +8,8 @@ I build tools that help people inspect what a model did and decide when to trust
 
 ## Explore the work
 
+[View the illustrated walkthrough](docs/project-walkthrough.md) to compare each project’s artwork with its product screenshots and follow the links to the code behind them.
+
 | Project | What to try | Product view |
 | --- | --- | --- |
 | [AgentTrace](https://github.com/SachitBabbar07/AgentTrace) | Follow a support request through retrieval and generation. Compare the time spent in each span. | [Trace inspector](public/work/trace.webp) |
