@@ -1,5 +1,7 @@
 # Sachit Babbar · Interactive portfolio
 
+[![Portfolio checks](https://github.com/SachitBabbar07/portfolio/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/SachitBabbar07/portfolio/actions/workflows/ci.yml)
+
 I build tools that help people inspect what a model did and decide when to trust its output. This portfolio brings three of those projects into a landscape you can explore with a mouse, keyboard or touchscreen.
 
 ![The portfolio homepage with the red-jacketed traveller, an illustrated mountain range and weather controls](docs/desktop.png)
@@ -39,6 +41,10 @@ Open the local address printed by Vite. On Windows, use `npm.cmd` if PowerShell 
 | `npm run format` | Format the source, tests and configuration with Prettier. |
 
 The [test suite](tests/) uses an installed Google Chrome by default. For Edge, set `PLAYWRIGHT_CHANNEL=msedge`. For Firefox or WebKit, install the relevant browser with `npx playwright install firefox webkit` and set `PLAYWRIGHT_BROWSER` to `firefox` or `webkit`. Run one suite at a time because the preview server uses port 4173.
+
+## Automated checks
+
+The [GitHub Actions workflow](.github/workflows/ci.yml) checks every push to `main` and pull request targeting `main`. It installs the locked dependencies on Node.js 24, builds the production site and runs Playwright against the local preview in headless Chromium. The suite covers navigation, keyboard and touch input, responsive layouts, motion preferences and accessibility with axe. The workflow has read-only repository access and no deployment step.
 
 ## How the landscape works
 

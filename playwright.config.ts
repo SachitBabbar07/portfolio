@@ -1,5 +1,7 @@
 import { defineConfig } from '@playwright/test'
 
+// CI installs Playwright's matching headless shell. Local runs default to desktop Chrome.
+const chromiumChannel = process.env.PLAYWRIGHT_CHANNEL || (process.env.CI ? undefined : 'chrome')
 const browserName =
   process.env.PLAYWRIGHT_BROWSER === 'webkit'
     ? 'webkit'
@@ -13,7 +15,7 @@ export default defineConfig({
   timeout: 30_000,
   use: {
     browserName,
-    channel: browserName === 'chromium' ? process.env.PLAYWRIGHT_CHANNEL || 'chrome' : undefined,
+    channel: browserName === 'chromium' ? chromiumChannel : undefined,
     baseURL: 'http://127.0.0.1:4173',
     reducedMotion: 'reduce',
     trace: 'retain-on-failure',
