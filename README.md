@@ -6,7 +6,7 @@ I build tools that help people inspect what a model did and decide when to trust
 
 ![The portfolio homepage with the red-jacketed traveller, an illustrated mountain range and weather controls](docs/desktop.png)
 
-[Mobile](docs/phone.png) · [Night scene](docs/night.png) · [Trail map](docs/trail-map.png) · [About](docs/about.png) · [About on mobile](docs/about-phone.png)
+[Mobile](docs/phone.png) · [Night scene](docs/night.png) · [Trail map](docs/trail-map.png) · [About](docs/about.png) · [About on mobile](docs/about-phone.png) · [Release notes](CHANGELOG.md)
 
 ## Explore the work
 
